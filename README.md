@@ -95,6 +95,6 @@ https://drive.google.com/drive/folders/1d0tgcnZY21C8hKE7a2NcPTu297EQHcoM?usp=sha
 
 
 ## 👤 Author  
-**Vishal Ratnakar**  
+**Bindusri Viswanadhula**  
 📧 [bindusriviswanadhula45@gmail.com]  
 🔗 [https://www.linkedin.com/in/bindusriviswanadhula/]
